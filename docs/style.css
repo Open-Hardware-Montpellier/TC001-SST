@@ -10,8 +10,10 @@ a { color: var(--accent); text-underline-offset: .26em; }
 a:hover { text-decoration-thickness: .16em; }
 :focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
 .wrapper { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
-.masthead { display: flex; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; border-bottom: 1px solid var(--line); }
-.brand { color: var(--ink); font-weight: 700; text-decoration: none; }
+.masthead { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; border-bottom: 1px solid var(--line); }
+.brand { display: inline-block; padding: .5rem .65rem; background: #edf5f2; border-radius: .55rem; }
+.brand img { display: block; width: clamp(132px, 20vw, 184px); height: auto; }
+.masthead nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
 .hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(24px, 6vw, 88px); align-items: center; padding-block: clamp(3rem, 9vw, 7rem); }
 .product { color: var(--accent); font: 700 1rem/1.5 ui-monospace, monospace; letter-spacing: .12em; }
 h1, h2, h3 { line-height: 1.1; margin: 0; }
