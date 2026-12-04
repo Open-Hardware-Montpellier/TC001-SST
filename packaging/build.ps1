@@ -17,6 +17,7 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Échec de PyInstaller.' }
 
     $licenses = New-Item 'release/dist/TC001-SST/Licences' -ItemType Directory -Force
+    Copy-Item packaging/licenses/*.txt -Destination $licenses.FullName
     $sitePackages = & $Python -c 'import sysconfig; print(sysconfig.get_path("purelib"))'
     foreach ($metadata in Get-ChildItem $sitePackages -Filter '*.dist-info' -Directory) {
         $notices = Get-ChildItem $metadata.FullName -Recurse -File |

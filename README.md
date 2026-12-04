@@ -4,7 +4,7 @@ Sous-titres français en direct sur une matrice **Ulanzi TC001**. L’applicatio
 
 ## Installation
 
-1. Ouvrir la [page d’installation](https://open-hardware-montpellier.github.io/TC001-SST/) dans Chrome ou Edge sur ordinateur. Brancher le TC001 avec un câble USB de données et cliquer sur **Installer le firmware USB**. L’installation remplace le firmware présent.
+1. Ouvrir la [page d’installation](https://ohm.libre.ovh/TC001-SST/) dans Chrome ou Edge sur ordinateur. Brancher le TC001 avec un câble USB de données et cliquer sur **Installer le firmware USB**. L’installation remplace le firmware présent.
 2. Télécharger et lancer [TC001-SST-Setup-x64.exe](https://github.com/Open-Hardware-Montpellier/TC001-SST/releases/latest/download/TC001-SST-Setup-x64.exe). L’installeur contient Python, Vosk et le modèle français Rapide. Il ajoute TC001-SST au menu Démarrer. L’installeur de cette version est non signé.
 3. Dans TC001-SST, choisir le micro et le port COM, puis cliquer sur **Démarrer**. Décocher **Envoyer vers** pour utiliser les sous-titres uniquement sur le PC.
 
