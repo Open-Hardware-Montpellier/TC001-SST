@@ -1,0 +1,41 @@
+:root {
+  color-scheme: dark;
+  --bg: #101714; --panel: #18221d; --ink: #eff5ee; --muted: #b7c8bb;
+  --accent: #c5f78c; --line: #405145;
+  font: 100%/1.58 system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); }
+a { color: var(--accent); text-underline-offset: .26em; }
+a:hover { text-decoration-thickness: .16em; }
+:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.wrapper { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.masthead { display: flex; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; border-bottom: 1px solid var(--line); }
+.brand { color: var(--ink); font-weight: 700; text-decoration: none; }
+.hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(24px, 6vw, 88px); align-items: center; padding-block: clamp(3rem, 9vw, 7rem); }
+.product { color: var(--accent); font: 700 1rem/1.5 ui-monospace, monospace; letter-spacing: .12em; }
+h1, h2, h3 { line-height: 1.1; margin: 0; }
+h1 { font-size: clamp(3rem, 6.4vw, 5.7rem); letter-spacing: -.075em; }
+h2 { font-size: clamp(2.15rem, 4vw, 3.35rem); letter-spacing: -.055em; }
+h3 { font-size: 1.45rem; letter-spacing: -.025em; }
+.lead { font-size: 1.18rem; }
+p, figcaption, footer { color: var(--muted); }
+strong { color: var(--ink); }
+.buttons { display: flex; align-items: center; gap: 1.3rem; flex-wrap: wrap; }
+.button { display: inline-block; padding: .72rem 1rem; border: 0; border-radius: .45rem; background: var(--accent); color: #172310; font: inherit; font-weight: 750; text-decoration: none; cursor: pointer; }
+.button:hover { background: #e0ffbc; }
+.device { border-radius: 1.35rem; padding: 1.2rem; background: linear-gradient(155deg,#4a5450,#252d29 60%,#171d19); border: 1px solid #64716a; box-shadow: 0 16px 38px #0006; }
+figure { margin: 0; }
+canvas { display: block; width: 100%; height: auto; border-radius: .35rem; background: #121915; }
+figcaption { margin-top: 1rem; font-size: .9rem; }
+.instructions { background: var(--panel); border-block: 1px solid var(--line); padding-block: clamp(2.5rem, 6vw, 5rem); }
+.steps { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 5vw, 68px); margin-top: 2rem; }
+article { border-top: 1px solid var(--line); padding-top: 1.3rem; }
+.details { padding-block: clamp(2.5rem, 6vw, 5rem); }
+.details p { max-width: 70ch; }
+footer { border-top: 1px solid var(--line); padding-block: 1rem 2rem; }
+@media (max-width: 700px) {
+  .hero, .steps { grid-template-columns: 1fr; }
+  .hero { gap: 2.5rem; }
+  .masthead { flex-wrap: wrap; }
+}

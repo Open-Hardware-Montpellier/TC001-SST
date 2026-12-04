@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Affichez les sous-titres du micro de votre PC sur une matrice Ulanzi TC001.">
+  <title>TC001-SST — Sous-titres sur Ulanzi TC001</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="https://unpkg.com/esp-web-tools@10.5.2/dist/web/install-button.js?module"></script>
+</head>
+<body>
+  <header class="wrapper masthead">
+    <a class="brand" href="https://github.com/Open-Hardware-Montpellier">Open Hardware Montpellier</a>
+    <a href="https://github.com/Open-Hardware-Montpellier/TC001-SST">Dépôt GitHub</a>
+  </header>
+  <main>
+    <section class="wrapper hero">
+      <div>
+        <p class="product">TC001-SST</p>
+        <h1>La parole en pixels</h1>
+        <p class="lead">Parlez dans le micro du PC. Les sous-titres français défilent sur l’Ulanzi TC001 et restent consultables dans l’historique Windows. La transcription se fait en local.</p>
+        <div class="buttons">
+          <a class="button" href="#installer">Installer le projet</a>
+          <a href="https://github.com/Open-Hardware-Montpellier/TC001-SST/archive/refs/heads/main.zip">Télécharger les sources</a>
+        </div>
+      </div>
+      <figure>
+        <div class="device">
+          <canvas id="matrix" width="640" height="160" role="img" aria-label="Simulation de la matrice affichant SALUT"></canvas>
+        </div>
+        <figcaption>Simulation · Matrice 32 × 8 pixels</figcaption>
+      </figure>
+    </section>
+    <section class="instructions" id="installer">
+      <div class="wrapper">
+        <h2>Installer le projet</h2>
+        <div class="steps">
+          <article>
+            <h3>Programmer la matrice</h3>
+            <p>Branchez un <strong>Ulanzi TC001</strong> avec un câble USB de données. Fermez les applications qui utilisent son port série, puis ouvrez cette page avec Chrome ou Edge sur ordinateur.</p>
+            <p>L’installation remplace le firmware présent. Sélectionnez le port USB du TC001 dans la fenêtre du navigateur.</p>
+            <esp-web-install-button manifest="firmware/manifest.json">
+              <button class="button" slot="activate">Installer le firmware USB</button>
+              <span slot="unsupported">Ouvrez cette page avec Chrome ou Edge sur ordinateur.</span>
+              <span slot="not-allowed">L’installateur USB nécessite une page HTTPS.</span>
+            </esp-web-install-button>
+          </article>
+          <article>
+            <h3>Installer l’application</h3>
+            <p>Lancez le programme d’installation Windows 64 bits. Il inclut le moteur de transcription et le modèle français Rapide.</p>
+            <p>Ouvrez <strong>TC001-SST</strong> depuis le menu Démarrer, choisissez votre micro et le port COM de la matrice, puis cliquez sur <strong>Démarrer</strong>.</p>
+            <a class="button" href="https://github.com/Open-Hardware-Montpellier/TC001-SST/releases/latest/download/TC001-SST-Setup-x64.exe">Télécharger pour Windows</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrapper details">
+      <h2>Comment ça marche</h2>
+      <p>Vosk propose des mots au fil de la phrase. Le PC envoie les mots stabilisés au TC001 par USB. Sur la matrice, le défilement accélère si plusieurs mots attendent, dans la limite réglée dans l’application.</p>
+      <p>Le mode <strong>Précis</strong> s’active en ajoutant le modèle français complet.</p>
+      <div class="buttons">
+        <a href="https://github.com/Open-Hardware-Montpellier/TC001-SST#mode-précis">Instructions du mode Précis</a>
+        <a href="https://github.com/Open-Hardware-Montpellier/TC001-SST/releases/latest">Notes de version</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrapper">TC001-SST · Open Hardware Montpellier</footer>
+  <script src="matrix.js" defer></script>
+</body>
+</html>
