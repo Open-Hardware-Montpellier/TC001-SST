@@ -42,3 +42,7 @@ Adapter le port avant l’upload. Pour reconstruire l’installeur, installer [I
 - [Vosk et modèles français](https://alphacephei.com/vosk/models), [sounddevice](https://github.com/spatialaudio/python-sounddevice) et [pySerial](https://github.com/pyserial/pyserial) côté PC.
 - [Arduino-ESP32 2.0.17](https://github.com/espressif/arduino-esp32/tree/2.0.17), [Adafruit GFX](https://github.com/adafruit/Adafruit-GFX-Library/tree/1.12.6) et [Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel/tree/1.12.4) côté firmware. [Documentation matérielle du TC001](https://github.com/rroels/ulanzi_tc001_hardware).
 - [ESP Web Tools](https://esphome.github.io/esp-web-tools/) pour l’installation USB depuis GitHub Pages.
+
+## Utilisation de ChatGPT
+
+J’ai utilisé ChatGPT (GPT-6.2 Sol) pour réaliser ce projet.
